@@ -1,0 +1,39 @@
+/* Toutes les couleurs de l'app, reprises de la maquette. Aucune couleur ne s'écrit ailleurs. */
+.app {
+  --bg: #e8edf2; --card: #fff; --soft: #f1f4f7; --ink: #15202b; --mut: #52606d; --line: #d6dde4;
+  --work: #1f5bd8; --wait: #a84a08; --done: #24704e; --queue: #5f6c78; --fail: #b3261e;
+  --fill: #15202b; --onfill: #fff;
+  --glass: rgba(255, 255, 255, .5); --hi: rgba(255, 255, 255, .95); --lo: rgba(90, 115, 140, .28); --sh: rgba(40, 60, 85, .32);
+  --f1: #c3d9f7; --f2: #f3dccb; --f3: #cbe8dc; --band: rgba(255, 255, 255, .34);
+  --gloss: linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .06) 42%, rgba(0, 0, 0, .1));
+}
+.app.sombre {
+  --bg: #11171d; --card: #222c36; --soft: #2d3944; --ink: #e9eef3; --mut: #a3b0bc; --line: #3a4753;
+  --work: #86b4ff; --wait: #ffb27a; --done: #84d9b0; --queue: #9aa7b3; --fail: #ff9d94;
+  --fill: #e9eef3; --onfill: #11171d;
+  --glass: rgba(60, 76, 92, .42); --hi: rgba(255, 255, 255, .34); --lo: rgba(0, 0, 0, .4); --sh: rgba(0, 0, 0, .6);
+  --f1: #1d3557; --f2: #46301f; --f3: #1a3d34; --band: rgba(255, 255, 255, .035);
+}
+.app {
+--fond-fini: #bfe3d0; --encre-fini: #103a28;
+--fond-travail: #1f5bd8; --encre-travail: #fff;
+--fond-controle: #c3d8fc; --encre-controle: #10316f;
+--fond-corrige: #f6c3bc; --encre-corrige: #6d130c;
+--fond-attend: #fbdfc4; --encre-attend: #6b2f05;
+--fond-quota: #d3dbe3; --encre-quota: #26323d;
+--fond-toi: #a84a08; --encre-toi: #fff;
+--fond-echoue: #b3261e; --encre-echoue: #fff;
+--lien-attente: #b85a10; --lien-lie: #7a3fc4;
+
+}
+.app.sombre {
+--fond-fini: #1d4937; --encre-fini: #d3f3e3;
+--fond-travail: #86b4ff; --encre-travail: #0b1f45;
+--fond-controle: #24406f; --encre-controle: #dbe8ff;
+--fond-corrige: #6b231d; --encre-corrige: #ffe0dc;
+--fond-attend: #4d3119; --encre-attend: #ffe1c7;
+--fond-quota: #33404c; --encre-quota: #e0e7ed;
+--fond-toi: #ffb27a; --encre-toi: #3c1a02;
+--fond-echoue: #ff9d94; --encre-echoue: #3d0a06;
+--lien-attente: #ffb27a; --lien-lie: #c9a2ff;
+}

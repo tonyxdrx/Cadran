@@ -1,0 +1,52 @@
+name: Installeur Windows
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  installeur:
+    runs-on: windows-latest
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Installer Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: relais/go.mod
+          cache-dependency-path: relais/go.mod
+
+      - name: Installer les dependances
+        run: npm ci --ignore-scripts
+
+      - name: Verifier et compiler l installeur Windows
+        run: |
+          npm run verifier
+          npm run installeur
+
+      - name: Deposer l installeur en artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cadran-Windows-Installer
+          path: sortie/installeur/Cadran-*.exe
+          if-no-files-found: error
+
+      - name: Publier en pre-release GitHub (sur tag v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: true
+          generate_release_notes: true
+          files: sortie/installeur/Cadran-*.exe

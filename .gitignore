@@ -1,0 +1,12 @@
+node_modules/
+sortie/
+*.exe
+*.db
+*.db-wal
+*.db-shm
+*.log
+relais/relais
+_a_supprimer/
+docs/.obsidian/
+essai-s0/
+banc-essai/

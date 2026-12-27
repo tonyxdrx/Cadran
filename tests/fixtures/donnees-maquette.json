@@ -1,0 +1,252 @@
+{
+ "phase": "P1 Construction",
+ "projet": "Projet-exemple",
+ "memesFichiers": [
+  [
+   "E1",
+   "E3"
+  ]
+ ],
+ "etapes": [
+  {
+   "code": "S1",
+   "titre": "Socle de l’app",
+   "colonne": 0,
+   "rangee": 3.5,
+   "teinte": "fini",
+   "agent": "@lynx",
+   "ia": "Codex",
+   "temps": "12 min",
+   "jetons": "179 k",
+   "refus": 0,
+   "apres": []
+  },
+  {
+   "code": "E4",
+   "titre": "Quiz",
+   "colonne": 1,
+   "rangee": 0,
+   "teinte": "fini",
+   "agent": "@cobra",
+   "ia": "Claude",
+   "temps": "11 min",
+   "jetons": "215 k",
+   "refus": 0,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "E2",
+   "titre": "Cours et mémo",
+   "colonne": 1,
+   "rangee": 1,
+   "teinte": "fini",
+   "agent": "@ibis",
+   "ia": "Codex",
+   "temps": "22 min",
+   "jetons": "275 k",
+   "refus": 2,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "F1",
+   "titre": "Créer un chapitre",
+   "colonne": 1,
+   "rangee": 2,
+   "teinte": "fini",
+   "agent": "@onyx",
+   "ia": "Codex",
+   "temps": "16 min",
+   "jetons": "192 k",
+   "refus": 0,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "E1",
+   "titre": "Accueil et support",
+   "colonne": 1,
+   "rangee": 3,
+   "teinte": "controle",
+   "agent": "@comet",
+   "ia": "Codex",
+   "temps": "38 min",
+   "jetons": "561 k",
+   "refus": 3,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "E3",
+   "titre": "Exercices",
+   "colonne": 1,
+   "rangee": 4,
+   "teinte": "corrige",
+   "agent": "@ember",
+   "ia": "Claude",
+   "temps": "52 min",
+   "jetons": "640 k",
+   "refus": 4,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "F3",
+   "titre": "Terminal du projet",
+   "colonne": 1,
+   "rangee": 5,
+   "teinte": "travail",
+   "agent": "@moth",
+   "ia": "Claude",
+   "temps": "18 min",
+   "jetons": "96 k",
+   "refus": 0,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "S2",
+   "titre": "Navigation commune",
+   "colonne": 1,
+   "rangee": 6,
+   "teinte": "fini",
+   "agent": "@koi",
+   "ia": "Codex",
+   "temps": "5 min",
+   "jetons": "148 k",
+   "refus": 0,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "F2",
+   "titre": "Calculs et révisions",
+   "colonne": 1,
+   "rangee": 7,
+   "teinte": "fini",
+   "agent": "@slate",
+   "ia": "Antigravity",
+   "temps": "7 min",
+   "jetons": "205 k",
+   "refus": 1,
+   "apres": [
+    "S1"
+   ]
+  },
+  {
+   "code": "I1",
+   "titre": "Raccords",
+   "colonne": 2,
+   "rangee": 2,
+   "teinte": "quota",
+   "agent": "@nova",
+   "ia": "Antigravity",
+   "temps": "jusqu’à 19 h 40",
+   "jetons": "88 k",
+   "refus": 0,
+   "apres": [
+    "F1"
+   ]
+  },
+  {
+   "code": "E5",
+   "titre": "Écran du projet",
+   "colonne": 2,
+   "rangee": 5,
+   "teinte": "attend",
+   "agent": "Attend F3",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "F3"
+   ]
+  },
+  {
+   "code": "V1",
+   "titre": "Essai complet",
+   "colonne": 3,
+   "rangee": 4,
+   "teinte": "attend",
+   "agent": "Attend E3 et E5",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "E3",
+    "E5"
+   ]
+  },
+  {
+   "code": "V2",
+   "titre": "Vrai chapitre",
+   "colonne": 4,
+   "rangee": 3,
+   "teinte": "attend",
+   "agent": "Attend V1",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "V1"
+   ]
+  },
+  {
+   "code": "V3",
+   "titre": "Vrais projets",
+   "colonne": 4,
+   "rangee": 5,
+   "teinte": "attend",
+   "agent": "Attend V1",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "V1"
+   ]
+  },
+  {
+   "code": "V4",
+   "titre": "Captures finales",
+   "colonne": 5,
+   "rangee": 4,
+   "teinte": "attend",
+   "agent": "Attend V2 et V3",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "V2",
+    "V3"
+   ]
+  },
+  {
+   "code": "B1",
+   "titre": "Bilan",
+   "colonne": 5,
+   "rangee": 5.6,
+   "teinte": "attend",
+   "agent": "Attend V4",
+   "ia": "",
+   "temps": "",
+   "jetons": "",
+   "refus": 0,
+   "apres": [
+    "V4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "cadran",
+  "version": "0.1.11",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 || ^22.18.0"
+  },
+  "scripts": {
+    "types": "tsc --noEmit",
+    "test": "vitest run",
+    "verifier": "npm run types && npm test",
+    "construire:relais": "go -C relais build -o relais.exe .",
+    "construire": "electron-vite build",
+    "installeur": "npm run construire:relais && electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "@xterm/addon-serialize": "0.14.0",
+    "@xterm/headless": "6.0.0",
+    "node-pty": "1.2.0-beta.19",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@fontsource-variable/instrument-sans": "5.3.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/addon-webgl": "0.19.0",
+    "@xterm/xterm": "6.0.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "electron-vite": "6.0.0",
+    "playwright": "1.66.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  },
+  "main": "sortie/construit/principal.js",
+  "description": "Cadran — Orchestrateur Windows pour agents IA de code",
+  "author": "tonyxdrx",
+  "license": "MIT"
+}

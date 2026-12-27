@@ -1,0 +1,52 @@
+# Installeur Windows, pour l'utilisateur seul.
+appId: fr.cadran.app
+productName: Cadran
+directories:
+  output: sortie/installeur
+  buildResources: ressources
+files:
+  - sortie/construit/**
+  - package.json
+  - '!node_modules/node-pty/{src,scripts,deps,third_party,typings}/**'
+  - '!node_modules/node-pty/prebuilds/{darwin-*,win32-arm64}/**'
+  - '!node_modules/node-addon-api/**'
+  - '!**/*.{pdb,map}'
+# Ces fichiers sont chargés par Windows lui-même : ils ne peuvent pas rester dans l'archive.
+asarUnpack:
+  - node_modules/node-pty/**
+# node-pty contient déjà ses programmes compilés : ne rien recompiler.
+npmRebuild: false
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+electronLanguages: [fr, en-US]
+# Pas de « files » ici : electron-builder y ajouterait tout le dossier du projet, essais et captures compris.
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  icon: ressources/icone.png
+  artifactName: Cadran-${version}.${ext}
+  extraResources:
+    - from: relais/relais.exe
+      to: relais.exe
+    - from: skills
+      to: skills
+linux:
+  target: [dir]
+  icon: ressources/icone.png
+  extraResources:
+    - from: relais/relais
+      to: relais
+    - from: skills
+      to: skills
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  runAfterFinish: true
+  # Désinstaller ne doit jamais effacer l'historique utilisateur.
+  deleteAppDataOnUninstall: false
+publish: null
