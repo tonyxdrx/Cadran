@@ -25,7 +25,14 @@
   <a href="docs/visite/visite-en.mp4"><img src="docs/visite/visite-en.webp" alt="The 30-second tour of Cadran: the idea, the plan, the checks, the history, the terminals, the quotas and the other AIs." width="100%"></a>
 </p>
 
-<p align="center"><sub><a href="docs/visite/visite-en.mp4">Watch with sound</a>, 30 seconds</sub></p>
+<div align="center">
+<details>
+<summary><strong>Watch with sound</strong>, 30 seconds</summary>
+
+https://github.com/user-attachments/assets/26bb00d3-16fa-49fc-a369-cfab0c9441dc
+
+</details>
+</div>
 
 <br><br>
 

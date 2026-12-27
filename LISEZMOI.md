@@ -25,7 +25,14 @@
   <a href="docs/visite/visite-fr.mp4"><img src="docs/visite/visite-fr.webp" alt="La visite de Cadran en 30 secondes : l’idée, le plan, le contrôle, l’historique, les terminaux, les quotas et les autres IA." width="100%"></a>
 </p>
 
-<p align="center"><sub><a href="docs/visite/visite-fr.mp4">Regarder avec le son</a>, 30 secondes</sub></p>
+<div align="center">
+<details>
+<summary><strong>Regarder avec le son</strong>, 30 secondes</summary>
+
+https://github.com/user-attachments/assets/0b7017b6-d716-4dff-89f6-fcd121e31287
+
+</details>
+</div>
 
 <br><br>
 
